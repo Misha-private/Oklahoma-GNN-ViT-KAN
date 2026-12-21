@@ -1,0 +1,6 @@
+# Install a PyTorch build appropriate to your CUDA driver separately.
+# Unpinned dependency inventory, not an exact training-environment lock file.
+numpy
+scipy
+matplotlib
+torch

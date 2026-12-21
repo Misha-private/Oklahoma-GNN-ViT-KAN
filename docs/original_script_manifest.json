@@ -1,0 +1,92 @@
+[
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/evaluate_direct_gnn_vit_comparison_a1_a2_a3_v1.py",
+    "sha256": "9c888f8b4a3f50bdbd02a810aa180ac800e2692b67aff773c10544ceb97c9b6e",
+    "bytes": 7431
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/run_train_annette_final.sh",
+    "sha256": "3436306781d8ca11e28107065659750539cecafc07a2921edcf92d41a0a23293",
+    "bytes": 3714
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/train_oklahoma_multivariate_gnn_vit_v0.py",
+    "sha256": "1d27b0347c89dba6a7495a22720cb67db39060e3f5a9b5e328f52df8b04ada62",
+    "bytes": 15258
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/train_direct_gnn_vit_kan_q_v1.py",
+    "sha256": "82e0ac126accb15db8e17fea3ecac05712c6cf0f830b7b6311b1f8744c794c6e",
+    "bytes": 409
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/run_evaluate_annette_final.sh",
+    "sha256": "3b16aa8f9e836965c78a051c891b6b7618d1a2254d15cf83541d9abb5c73170a",
+    "bytes": 2986
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/train_direct_gnn_vit_kan_q_ps_v1.py",
+    "sha256": "3ce27fe205b892e3e8d880157bed284bf2182a0694d9f225e6afc7fab01ab8b3",
+    "bytes": 397
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/test_multivariate_gnn_vit_v0.py",
+    "sha256": "412dc2338f1838d8787f15b9e0c275814762a5a3ce5c1010db1d5640e0dae46d",
+    "bytes": 12747
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/oklahoma_gnn_vit_kan_q_ps_v1.py",
+    "sha256": "6943138b47bae388d563f0b79182fd5b40f9d426a902e74be00cc969a5882b95",
+    "bytes": 1011
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/oklahoma_gnn_vit_kan_q_v1.py",
+    "sha256": "2e479da727f47d6c214d3af32d39bcd8aaf0fa11a4442bde6f57bfaedd9a5bc2",
+    "bytes": 1887
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/train_direct_gnn_vit_v1.py",
+    "sha256": "2df534bdaa824d8f2baa7e36b9e7e23d3d9ae51ddbfe4cb64c3bd00bc14bc24f",
+    "bytes": 12713
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/build_multivariate_sample_v0.py",
+    "sha256": "deaa40bd3c1865f813413db96f9f7832a30557c72f84f5aa4636f164dd536464",
+    "bytes": 10289
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_3dvar/build_multivariate_month_v0.py",
+    "sha256": "2880d20f4e258d8c2f2a6390720385760367703ed79e2429f725bf60585ee8a1",
+    "bytes": 11768
+  },
+  {
+    "path": "correct_temp_obs/scripts/build_corrected_temperature_dataset_2023.py",
+    "sha256": "6a6b428da31947c5f3f32806b0f3d9b33bf790f32bdd97b18eec1f6c05b9c7a4",
+    "bytes": 31169
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_plots/visualize_annette_final_v1.py",
+    "sha256": "359a6e96bce0d9486c5f1cedd1e603a9a46a31727646d0a18d0cc14043c09dc9",
+    "bytes": 15086
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_plots/plot_annette_training_history.py",
+    "sha256": "b1d7843a8447d212d63827c6c428ac2787e0c425e02584b9ec044c5d0cba5e14",
+    "bytes": 3777
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_plots/run_visualize_annette_paper_v2.sh",
+    "sha256": "f2036e8f827ae8ffecc1d0c02675a7c249fa191c0b7daaabdebc08c9da7a6186",
+    "bytes": 1808
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_plots/visualize_annette_paper_v2.py",
+    "sha256": "8fc20a4bcdb4b577c08d71e9d38cd37fc3a89f5f4dda0bef4e8ac97d55bfd0ea",
+    "bytes": 17364
+  },
+  {
+    "path": "Multivariate_3DVAR/scripts_plots/run_visualize_annette_final_v1.sh",
+    "sha256": "a8421dbf8bde3e07f9172d3a283f1e37c3adcf2fdcb119e6a59f0e45ce463ecf",
+    "bytes": 1771
+  }
+]

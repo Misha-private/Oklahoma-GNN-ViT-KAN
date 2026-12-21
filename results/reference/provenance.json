@@ -1,0 +1,25 @@
+{
+  "source": "Author-supplied CSV and metadata pasted in conversation; transcribed, not rerun",
+  "job_id": 27989177,
+  "period": "202307-202312",
+  "cases": 4416,
+  "grid_shape": [
+    171,
+    331
+  ],
+  "checkpoint_epochs": {
+    "A1": 96,
+    "A2": 89,
+    "A3": 75
+  },
+  "parameters": {
+    "A1": 5057030,
+    "A2": 5057567,
+    "A3": 5058104
+  },
+  "forward_ms_per_case": {
+    "A1": 1.741380913712867,
+    "A2": 1.8913520896972655,
+    "A3": 2.000387747577169
+  }
+}

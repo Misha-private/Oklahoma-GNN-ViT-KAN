@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when using this research code; publication details will be added after acceptance."
+title: "Selective Spline-Based Output Heads for Multivariate Surface Analysis over Oklahoma Using Graph Neural Networks and Vision Transformers"
+type: software
+authors:
+  - family-names: Rancic
+    given-names: Miodrag
+    affiliation: Lynker
+    email: mrancic@lynker.com
+repository-code: "https://github.com/Misha-private/Oklahoma-GNN-ViT-KAN"
